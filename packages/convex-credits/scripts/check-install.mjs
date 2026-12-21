@@ -12,7 +12,7 @@ import {
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
-const convexVersion = process.env.CREDITS_TEST_CONVEX_VERSION ?? "1.42.1";
+const convexVersion = process.env.CREDITS_TEST_CONVEX_VERSION ?? "1.46.0";
 const temporary = mkdtempSync(join(tmpdir(), "convex-credits-install-"));
 function run(command, args, cwd = temporary) {
   return execFileSync(command, args, {
@@ -40,7 +40,7 @@ try {
         convex: convexVersion,
       },
       devDependencies: {
-        "convex-test": "0.0.54",
+        "convex-test": "0.0.76",
         vitest: "4.1.10",
         vite: "8.2.1",
         typescript: "5.9.3",
